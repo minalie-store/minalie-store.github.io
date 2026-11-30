@@ -12,6 +12,8 @@ window.CONFIG = {
   shopee: "https://shopee.vn/minalie.vn",
   tiktok: "https://www.tiktok.com/@minalie.vn",
   youtube: "https://www.youtube.com/@minalie.official",
+  fbGroup: "https://www.facebook.com/groups/minalie.store",
+  zaloGroup: "https://zalo.me/g/z7laptywpxtb1iv3qc7b",
   address: "Hà Đông, Hà Nội",
   bank: { name: "Techcombank", number: "0698 6986 94", holder: "Phạm Thị Nga" },
   shipFee: 25000,
