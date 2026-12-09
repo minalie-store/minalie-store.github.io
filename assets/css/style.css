@@ -652,9 +652,8 @@ h1, h2, h3, h4 { letter-spacing: 0; }
 .bf-num { display: none; }
 @media (max-width: 599px) { .bf-pics img:nth-child(4) { display: none; } .bf-txt { flex-basis: 42%; } }
 
-/* Trang sản phẩm kiểu Burberry (09/12/2026): lưới ảnh lớn bên trái, thông tin gọn dính bên phải, tên cỡ nhỏ */
-.pdp { display: block; padding: 0 0 56px; }
-.pdp-wrap { max-width: 1480px; }
+/* Trang sản phẩm: điện thoại kiểu Burberry (vuốt ngang), máy tính giữ bản cũ (chị chốt 09/12/2026) */
+.gal-old { display: none; }
 .gallery-wrap { position: relative; }
 .gallery { display: flex; gap: 0; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
 .gallery::-webkit-scrollbar { display: none; }
@@ -662,16 +661,17 @@ h1, h2, h3, h4 { letter-spacing: 0; }
 .gimg img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .gimg .tag { top: 0; right: 0; left: auto; }
 .gcount { position: absolute; right: 12px; bottom: 12px; background: rgba(255,255,255,.85); color: var(--ink); font-size: 12px; letter-spacing: .08em; padding: 4px 10px; border-radius: 99px; }
-.pdp .info { padding: 28px 16px 0; }
-.pdp .info h1 { font-family: inherit; font-size: 18px; font-weight: 500; line-height: 1.35; letter-spacing: .02em; color: var(--ink); margin: 0 0 6px; text-transform: none; }
-.pdp .code { font-size: 11.5px; }
-.pdp .price { font-size: 16px; margin: 10px 0 4px; }
-.pdp .price .now { font-family: inherit; font-size: 17px; font-weight: 500; }
-.pdp .price .was { font-size: 14px; }
+@media (max-width: 899px) {
+  .pdp { display: block; padding: 0 0 56px; }
+  .pdp .info { padding: 28px 16px 0; }
+  .pdp .info h1 { font-family: inherit; font-size: 18px; font-weight: 500; line-height: 1.35; letter-spacing: .02em; color: var(--ink); margin: 0 0 6px; text-transform: none; }
+  .pdp .code { font-size: 11.5px; }
+  .pdp .price { font-size: 16px; margin: 10px 0 4px; }
+  .pdp .price .now { font-family: inherit; font-size: 17px; font-weight: 500; }
+  .pdp .price .was { font-size: 14px; }
+}
 @media (min-width: 900px) {
-  .pdp { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 56px; align-items: start; padding-top: 8px; }
-  .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; overflow: visible; scroll-snap-type: none; }
-  .gimg { flex: none; }
-  .gcount { display: none; }
-  .pdp .info { position: sticky; top: 92px; padding: 8px 0 0; max-height: calc(100vh - 108px); overflow-y: auto; scrollbar-width: thin; }
+  .gallery-wrap { display: none; }
+  .gal-old { display: grid; grid-template-columns: 76px 1fr; gap: 12px; align-content: start; }
+  .gal-old .thumbs { display: flex; flex-direction: column; gap: 8px; overflow-x: auto; }
 }
