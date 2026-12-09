@@ -72,7 +72,7 @@
       var pr = colorByCode(i.color.pairCode);
       rows.push({ code: i.color.pairCode, name: pr ? name(pr.p, pr.c) : i.color.pairName, size: l.size, qty: l.qty, note: "Bộ: quần" });
     } else {
-      var note = i.mode.id === "ao" && i.p.id === "marine-set" ? "Chỉ áo" : i.mode.id === "quan" && i.p.id === "marine-set" ? "Chỉ quần" : "";
+      var note = i.mode.id === "ao" && i.p.collection === "marine-set" ? "Chỉ áo" : i.mode.id === "quan" && i.p.collection === "marine-set" ? "Chỉ quần" : "";
       rows.push({ code: i.color.code, name: name(i.p, i.color), size: l.size, qty: l.qty, note: note });
     }
     return rows;

@@ -212,7 +212,7 @@ window.PRODUCTS = [
   },
   {
     id: "marine-set",
-    name: "Marine Set",
+    name: "Marine Set - xanh navy",
     collection: "marine-set",
     isNew: false,
     sizes: ["S", "M", "L", "XL"],
@@ -222,10 +222,40 @@ window.PRODUCTS = [
       { id: "quan", label: "Chỉ quần", groups: ["quan"], price: 449000, suffix: "quần" }
     ],
     colors: [
-      { id: "xanh-than", name: "Xanh than", hex: "#1f2a44", code: "SET-MARINE-XT", images: ["images/marine/marine-xanh-than-01.jpg", "images/marine/marine-xanh-than-02.jpg", "images/marine/marine-xanh-than-03.jpg", "images/marine/marine-xanh-than-04.jpg", "images/marine/marine-xanh-than-05.jpg", "images/marine/marine-xanh-than-06.jpg", "images/marine/marine-xanh-than-07.jpg", "images/marine/marine-xanh-than-08.jpg", "images/marine/marine-xanh-than-09.jpg"] },
+      { id: "xanh-than", name: "Xanh navy", hex: "#1f2a44", code: "SET-MARINE-XT", images: ["images/marine/marine-xanh-than-01.jpg", "images/marine/marine-xanh-than-02.jpg", "images/marine/marine-xanh-than-03.jpg", "images/marine/marine-xanh-than-04.jpg", "images/marine/marine-xanh-than-05.jpg", "images/marine/marine-xanh-than-06.jpg", "images/marine/marine-xanh-than-07.jpg", "images/marine/marine-xanh-than-08.jpg", "images/marine/marine-xanh-than-09.jpg"] }
+    ],
+    seo: { title: "Marine Set xanh navy: áo sơ mi cổ bẻ đai thắt eo và quần ống suông đũi tre", description: "Marine Set xanh navy: áo cổ bẻ có túi ngực và đai thắt eo, quần cạp cao ống suông có ly giữa, đũi tre mỏng nhẹ thoáng. Size S–XL, mua cả bộ hoặc lẻ. Minalie – Elegance in Ease.", alts: ["Marine Set xanh than: áo cổ bẻ có đai thắt eo và quần cạp cao ống suông, người mẫu toàn thân", "Marine Set xanh than góc 3/4, một tay đút túi quần, tựa tường bê tông", "Marine Set xanh than phối túi xách da, đứng cạnh tủ gỗ trong phòng ấm", "Người mẫu ngồi thoải mái trong Marine Set xanh than, thể hiện độ rủ của quần ống suông", "Cận cảnh cổ bẻ, túi ngực nắp gập và cúc áo Marine Set xanh than", "Chi tiết đai thắt eo bọc vải, khoá vuông và khuyên kim loại của áo Marine xanh than", "Chi tiết quần cạp cao, ly giữa và cúc cài của Marine Set xanh than", "Bảng màu Marine Set: xanh than và ngũ cốc, chất liệu đũi tre", "Bảng size Marine Set: thông số áo và quần size S, M, L, XL"] },
+    summary: "Bộ áo cổ bẻ có đai thắt eo và quần cạp cao ống suông, may từ đũi tre mỏng.",
+    highlights: [
+      "Đũi tre mỏng: nhẹ, thoáng, ít nhăn.",
+      "Áo cổ bẻ, có túi ngực và đai thắt eo.",
+      "Quần cạp cao, ống suông, có ly giữa.",
+      "Mua cả bộ, hoặc chỉ áo, hoặc chỉ quần."
+    ],
+    sizeGuide: {
+      type: "table",
+      note: "Thông số có thể chênh 1 – 2cm tùy phương pháp đo. Nếu số đo nằm giữa 2 size, nên chọn size lớn hơn để thoải mái hơn.",
+      tables: [
+        { title: "Áo (cm)", head: ["Size", "Ngực", "Dài áo", "Dài tay", "Rộng vai", "Rộng cửa tay"], rows: [["S", 95, 56, 20, "40,5", 31], ["M", 99, "57,5", "20,75", "41,5", 32], ["L", 103, 59, "21,5", "42,5", 33], ["XL", 107, "60,5", "22,25", "43,5", 34]] },
+        { title: "Quần (cm)", head: ["Size", "Bụng/Eo", "Mông", "Dài quần", "Rộng ống"], rows: [["S", 68, 94, 102, 31], ["M", 72, 98, 102, 32], ["L", 76, 102, 103, 33], ["XL", 80, 106, 104, 34]] }
+      ]
+    }
+  },
+  {
+    id: "marine-set-ngu-coc",
+    name: "Marine Set - ngũ cốc",
+    collection: "marine-set",
+    isNew: false,
+    sizes: ["S", "M", "L", "XL"],
+    modes: [
+      { id: "set", label: "Cả bộ", groups: ["set"], price: 649000 },
+      { id: "ao", label: "Chỉ áo", groups: ["ao"], price: 499000, suffix: "áo" },
+      { id: "quan", label: "Chỉ quần", groups: ["quan"], price: 449000, suffix: "quần" }
+    ],
+    colors: [
       { id: "ngu-coc", name: "Ngũ cốc", hex: "#d8c7a6", code: "SET-MARINE-NC", images: ["images/marine/marine-ngu-coc-01.jpg", "images/marine/marine-ngu-coc-02.jpg", "images/marine/marine-ngu-coc-03.jpg", "images/marine/marine-ngu-coc-04.jpg", "images/marine/marine-ngu-coc-05.jpg", "images/marine/marine-ngu-coc-06.jpg", "images/marine/marine-ngu-coc-07.jpg", "images/marine/marine-ngu-coc-08.jpg", "images/marine/marine-ngu-coc-09.jpg"] }
     ],
-    seo: { title: "Marine Set áo sơ mi cổ bẻ đai thắt eo và quần ống suông đũi tre", description: "Marine Set: áo cổ bẻ có túi ngực và đai thắt eo, quần cạp cao ống suông có ly giữa, may từ đũi tre mỏng nhẹ thoáng. Hai màu xanh than và ngũ cốc, size S–XL, mua cả bộ hoặc lẻ. Minalie – Elegance in Ease.", alts: { "xanh-than": ["Marine Set xanh than: áo cổ bẻ có đai thắt eo và quần cạp cao ống suông, người mẫu toàn thân", "Marine Set xanh than góc 3/4, một tay đút túi quần, tựa tường bê tông", "Marine Set xanh than phối túi xách da, đứng cạnh tủ gỗ trong phòng ấm", "Người mẫu ngồi thoải mái trong Marine Set xanh than, thể hiện độ rủ của quần ống suông", "Cận cảnh cổ bẻ, túi ngực nắp gập và cúc áo Marine Set xanh than", "Chi tiết đai thắt eo bọc vải, khoá vuông và khuyên kim loại của áo Marine xanh than", "Chi tiết quần cạp cao, ly giữa và cúc cài của Marine Set xanh than", "Bảng màu Marine Set: xanh than và ngũ cốc, chất liệu đũi tre", "Bảng size Marine Set: thông số áo và quần size S, M, L, XL"], "ngu-coc": ["Marine Set ngũ cốc: áo cổ bẻ có đai thắt eo và quần cạp cao ống suông, người mẫu toàn thân", "Marine Set ngũ cốc góc 3/4, một tay đút túi quần, tựa tường bê tông", "Áo Marine ngũ cốc phối quần jean ống rộng và túi xách khi đi sân bay", "Người mẫu ngồi ở sân bay trong áo Marine ngũ cốc phối quần jean, tay cầm cốc cà phê", "Chi tiết túi ngực, cúc áo, đai và khoá bọc vải của áo Marine ngũ cốc", "Cổ bẻ, hai túi ngực nắp gập và hàng cúc áo Marine ngũ cốc", "Chi tiết quần cạp cao, ly giữa và khoá đai bọc vải của Marine Set ngũ cốc", "Bảng màu Marine Set: xanh than và ngũ cốc, chất liệu đũi tre", "Bảng size Marine Set: thông số áo và quần size S, M, L, XL"] } },
+    seo: { title: "Marine Set ngũ cốc: áo sơ mi cổ bẻ đai thắt eo và quần ống suông đũi tre", description: "Marine Set ngũ cốc: áo cổ bẻ có túi ngực và đai thắt eo, quần cạp cao ống suông có ly giữa, đũi tre mỏng nhẹ thoáng. Size S–XL, mua cả bộ hoặc lẻ. Minalie – Elegance in Ease.", alts: ["Marine Set ngũ cốc: áo cổ bẻ có đai thắt eo và quần cạp cao ống suông, người mẫu toàn thân", "Marine Set ngũ cốc góc 3/4, một tay đút túi quần, tựa tường bê tông", "Áo Marine ngũ cốc phối quần jean ống rộng và túi xách khi đi sân bay", "Người mẫu ngồi ở sân bay trong áo Marine ngũ cốc phối quần jean, tay cầm cốc cà phê", "Chi tiết túi ngực, cúc áo, đai và khoá bọc vải của áo Marine ngũ cốc", "Cổ bẻ, hai túi ngực nắp gập và hàng cúc áo Marine ngũ cốc", "Chi tiết quần cạp cao, ly giữa và khoá đai bọc vải của Marine Set ngũ cốc", "Bảng màu Marine Set: xanh than và ngũ cốc, chất liệu đũi tre", "Bảng size Marine Set: thông số áo và quần size S, M, L, XL"] },
     summary: "Bộ áo cổ bẻ có đai thắt eo và quần cạp cao ống suông, may từ đũi tre mỏng.",
     highlights: [
       "Đũi tre mỏng: nhẹ, thoáng, ít nhăn.",
