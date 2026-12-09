@@ -330,7 +330,7 @@
     var mode = p.modes.filter(function (m) { return m.id === params.get("mode"); })[0] || p.modes[0];
     var color = p.colors.filter(function (c) { return c.id === params.get("color"); })[0] || p.colors[0];
     S = { p: p, mode: mode, color: color, size: "", img: 0, qty: 1 };
-    setTitle(p.name, p.summary);
+    setTitle((p.seo && p.seo.title) || p.name, (p.seo && p.seo.description) || p.summary);
     renderPDP();
   }
   function sizeTables(g) {
@@ -377,7 +377,7 @@
     var related = P.filter(function (x) { return x.id !== p.id; }).slice(0, 4).map(function (x) { return { p: x, m: x.modes[0] }; });
     var code = color.code + (mode.id === "bo" ? " + " + color.pairCode : "");
     app().innerHTML = crumbs([["Trang phục", "danh-muc.html"], [p.name, ""]]) +
-      '<div class="wrap"><div class="pdp"><div class="gallery' + (thumbs ? " has-thumbs" : "") + '">' + thumbs + '<div class="main-img">' + (cur ? '<img src="' + cur + '" alt="' + esc(p.name + " " + color.name) + '">' : placeholder(p.name)) + (pre ? '<span class="tag rose">Đặt trước</span>' : p.isNew ? '<span class="tag">Mới</span>' : "") + "</div></div>" +
+      '<div class="wrap"><div class="pdp"><div class="gallery' + (thumbs ? " has-thumbs" : "") + '">' + thumbs + '<div class="main-img">' + (cur ? '<img src="' + cur + '" alt="' + esc((p.seo && p.seo.alts && p.seo.alts[S.img]) || (p.name + " " + color.name)) + '">' : placeholder(p.name)) + (pre ? '<span class="tag rose">Đặt trước</span>' : p.isNew ? '<span class="tag">Mới</span>' : "") + "</div></div>" +
       '<div class="info"><h1>' + esc(p.name) + '</h1><div class="code">Mã sản phẩm: ' + esc(code) + "</div>" + priceHtml(pr) + earlyNote + preNote + pairNote + modes + colors + sizes +
       '<div class="links"><button class="linkbtn" id="b-calc">Công cụ đo size</button><button class="linkbtn" id="b-guide">Hướng dẫn chọn size</button></div>' +
       '<div class="err" id="err" role="alert"></div><div class="cta"><button class="btn ghost" id="b-add">' + (pre ? "Đặt trước" : "Thêm vào giỏ") + '</button><button class="btn" id="b-buy">Thanh toán</button></div>' +
