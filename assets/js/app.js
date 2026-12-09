@@ -377,13 +377,15 @@
     var related = P.filter(function (x) { return x.id !== p.id; }).slice(0, 4).map(function (x) { return { p: x, m: x.modes[0] }; });
     var code = color.code + (mode.id === "bo" ? " + " + color.pairCode : "");
     app().innerHTML = crumbs([["Trang phục", "danh-muc.html"], [p.name, ""]]) +
-      '<div class="wrap"><div class="pdp"><div class="gallery' + (thumbs ? " has-thumbs" : "") + '">' + thumbs + '<div class="main-img">' + (cur ? '<img src="' + cur + '" alt="' + esc((p.seo && p.seo.alts && p.seo.alts[S.img]) || (p.name + " " + color.name)) + '">' : placeholder(p.name)) + (pre ? '<span class="tag rose">Đặt trước</span>' : p.isNew ? '<span class="tag">Mới</span>' : "") + "</div></div>" +
+      '<div class="wrap pdp-wrap"><div class="pdp"><div class="gallery-wrap"><div class="gallery" id="gallery">' + (imgs.length ? imgs.map(function (s, k) { return '<figure class="gimg' + (k === 0 ? ' first' : '') + '"><img ' + (k ? 'loading="lazy" ' : '') + 'src="' + s + '" alt="' + esc((p.seo && p.seo.alts && p.seo.alts[k]) || (p.name + ' ' + color.name)) + '">' + (k === 0 ? (pre ? '<span class="tag rose">Đặt trước</span>' : p.isNew ? '<span class="tag">Mới</span>' : '') : '') + '</figure>'; }).join('') : '<figure class="gimg first">' + placeholder(p.name) + '</figure>') + '</div>' + (imgs.length > 1 ? '<div class="gcount" id="gcount" aria-live="polite">1 / ' + imgs.length + '</div>' : '') + '</div>' +
       '<div class="info"><h1>' + esc(p.name) + '</h1><div class="code">Mã sản phẩm: ' + esc(code) + "</div>" + priceHtml(pr) + earlyNote + preNote + pairNote + modes + colors + sizes +
       '<div class="links"><button class="linkbtn" id="b-calc">Công cụ đo size</button><button class="linkbtn" id="b-guide">Hướng dẫn chọn size</button></div>' +
       '<div class="err" id="err" role="alert"></div><div class="cta"><button class="btn ghost" id="b-add">' + (pre ? "Đặt trước" : "Thêm vào giỏ") + '</button><button class="btn" id="b-buy">Thanh toán</button></div>' +
       '<div class="acc"><details open><summary>Mô tả</summary><div class="body"><p>' + esc(p.summary) + "</p><ul>" + p.highlights.map(function (h) { return "<li>" + esc(h) + "</li>"; }).join("") + '</ul></div></details><details><summary>Đổi trả &amp; giao hàng</summary><div class="body"><ul><li>Đổi hàng trong 3 ngày kể từ ngày nhận.</li><li>Giao toàn quốc, dự kiến 3 – 5 ngày.</li><li>Phí vận chuyển ' + fmt(C.shipFee) + ", miễn phí cho đơn từ " + fmt(C.freeShipFrom) + ' hoặc đơn chuyển khoản.</li></ul><a class="linkbtn" href="doi-tra.html">Xem đầy đủ chính sách</a></div></details></div></div></div>' +
       '<div class="sh pdp-more"><h2>Sản phẩm liên quan</h2></div>' + gridHtml(related) + '<div style="height:64px"></div></div>';
     bindPDP();
+    var g = $("#gallery"), gc = $("#gcount");
+    if (g && gc) g.addEventListener("scroll", function () { gc.textContent = (Math.round(g.scrollLeft / Math.max(g.clientWidth, 1)) + 1) + " / " + imgs.length; }, { passive: true });
   }
   function bindPDP() {
     var root = app();
