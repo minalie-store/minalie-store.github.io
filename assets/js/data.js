@@ -46,7 +46,8 @@ window.STOCK = {
   "AO-LEN-KENGANG-DE": { S: 5, M: 5, L: 5, XL: 5 },
   "AO-LEN-POLO-TR": { Freesize: 5 },
   "AO-CANJI-TR": { Freesize: 5 },
-  "AO-CANJI-DE": { Freesize: 5 }
+  "AO-CANJI-DE": { Freesize: 5 },
+  "AO-COZY-DE": { Freesize: 5 }
 };
 
 window.COLLECTIONS = [
@@ -71,6 +72,32 @@ window.GROUPS = {
   - pairCode: mã SP của quần đi kèm khi mua bộ (theo màu).
 */
 window.PRODUCTS = [
+  {
+    id: "cozy-shirt",
+    name: "Cozy Shirt – Áo len dệt kim cổ polo xẻ V kẻ ngang",
+    collection: "ao-len-ke-ngang",
+    isNew: true,
+    sizes: ["Freesize"],
+    modes: [{ id: "main", label: "Áo", groups: ["ao"], price: 489000 }],
+    colors: [
+      { id: "den-ke-trang", name: "Đen kẻ trắng", hex: "#1c1c1c", code: "AO-COZY-DE", images: ["images/cozy/cozy-den-ke-trang-muse2-1.jpg","images/cozy/cozy-den-ke-trang-muse2-2.jpg","images/cozy/cozy-den-ke-trang-muse2-3.jpg","images/cozy/cozy-den-ke-trang-muse2-4.jpg","images/cozy/cozy-den-ke-trang-muse2-5.jpg","images/cozy/cozy-den-ke-trang-muse2-6.jpg","images/cozy/cozy-den-ke-trang-muse2-7.jpg","images/cozy/cozy-den-ke-trang-muse2-8.jpg"] }
+    ],
+    summary: "Áo len dệt kim dài tay, cổ polo bẻ phẳng xẻ chữ V sâu, gân len to xen những đường kẻ trắng mảnh trên nền đen.",
+    highlights: [
+      "Cổ polo bẻ phẳng, xẻ chữ V sâu, để lộ xương quai xanh thanh thoát.",
+      "Dài tay, không cúc; gấu áo và cổ tay bo gọn, không dày.",
+      "Gân len to xen những đường kẻ trắng mảnh trên nền đen.",
+      "Len dệt kim co giãn, ôm vừa người.",
+      "Freesize cho người dưới 65kg."
+    ],
+    sizeGuide: {
+      type: "table",
+      note: "Freesize, phù hợp người dưới 65kg. Vòng ngực đã cộng độ co giãn 10 – 13cm; số đo lấy thủ công nên có thể chênh 1 – 3cm. Nếu phân vân, vui lòng nhắn Zalo để được tư vấn.",
+      tables: [
+        { title: "Số đo áo (cm)", head: ["Size", "Vai", "Dài áo", "Vòng ngực", "Dài tay"], rows: [["Freesize", 36, 52, "86 – 99", 53]] }
+      ]
+    }
+  },
   {
     id: "canji-shirt",
     name: "Canji Shirt",
