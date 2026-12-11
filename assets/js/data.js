@@ -47,7 +47,8 @@ window.STOCK = {
   "AO-LEN-POLO-TR": { Freesize: 5 },
   "AO-CANJI-TR": { Freesize: 5 },
   "AO-CANJI-DE": { Freesize: 5 },
-  "AO-COZY-DE": { Freesize: 5 }
+  "AO-COZY-DE": { Freesize: 5 },
+  "AD-THANHLIEN-HD": { M: 5, L: 5, XL: 5 }
 };
 
 window.COLLECTIONS = [
@@ -55,6 +56,7 @@ window.COLLECTIONS = [
   { id: "marine-set", name: "Marine Set", blurb: "Bộ áo và quần đũi tre mỏng, nhẹ, thoáng." },
   { id: "ao-dai-nhien", name: "Áo dài Nhiên và An", blurb: "Áo dài tơ nhăn form suông nhẹ: Nhiên xanh rêu, An hồng tôm. Số lượng rất ít." },
   { id: "ao-len-ke-ngang", name: "Áo cộc len kẻ ngang", blurb: "Áo len dệt kim phong cách Paris Chic: kẻ ngang và polo cổ nâu." },
+  { id: "ao-dai-thanh-lien", name: "Áo dài Thanh Liên", blurb: "Áo dài lụa tằm hồng đào dệt hoa sen." },
   { id: "canji-shirt", name: "Canji Shirt", blurb: "Áo khoác cardigan dệt kim mỏng, cài nút ngọc trai." }
 ];
 
@@ -341,6 +343,26 @@ window.PRODUCTS = [
       weightRange: [42, 57],
       lengths: [["1m50", "chạm mắt cá chân"], ["1m55 – 1m58", "gần chạm mắt cá"], ["1m60 – 1m65", "trên mắt cá 5 – 8cm"]]
     }
+  },
+  {
+    id: "ao-dai-thanh-lien",
+    name: "Áo dài Thanh Liên",
+    collection: "ao-dai-thanh-lien",
+    isNew: true,
+    sizes: ["M", "L", "XL"],
+    modes: [{ id: "main", label: "Áo", groups: ["ao"], price: 1200000 }],
+    colors: [
+      { id: "hong-dao", name: "Hồng đào", hex: "#f2c6b4", code: "AD-THANHLIEN-HD", images: ["images/thanh-lien/thanh-lien-hong-dao-muse-1.jpg", "images/thanh-lien/thanh-lien-hong-dao-muse-2.jpg", "images/thanh-lien/thanh-lien-hong-dao-muse-3.jpg"] }
+    ],
+    seo: { title: "Áo dài Thanh Liên hồng đào: áo dài lụa tằm dệt hoa sen, cổ trụ tay dài", description: "Áo dài Thanh Liên màu hồng đào: lụa tằm dệt họa tiết hoa sen, cổ trụ, tay dài, cúc sen, tà áo thướt tha. Size M, L, XL." },
+    summary: "Áo dài lụa tằm màu hồng đào dệt họa tiết hoa sen, cổ trụ, tay dài.",
+    highlights: [
+      "Lụa tằm dệt họa tiết hoa sen, dày dặn.",
+      "Màu hồng đào nhã nhặn, hợp ngày Tết và dịp trang trọng.",
+      "Cổ trụ, tay dài, cài cúc sen.",
+      "May số lượng ít."
+    ],
+    sizeGuide: { type: "note", note: "Bảng số đo chi tiết sẽ được cập nhật. Vui lòng nhắn Zalo để được tư vấn size." }
   },
   {
     id: "quan-ao-dai-cap-khoa",
