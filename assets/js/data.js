@@ -53,7 +53,7 @@ window.STOCK = {
 window.COLLECTIONS = [
   { id: "elise-dress", name: "Elise Dress", blurb: "Váy tweed dáng suông, cổ sen và cúc bọc vải." },
   { id: "marine-set", name: "Marine Set", blurb: "Bộ áo và quần đũi tre mỏng, nhẹ, thoáng." },
-  { id: "ao-dai-nhien", name: "Áo dài Nhiên", blurb: "Áo dài tơ nhăn form suông nhẹ, số lượng rất ít." },
+  { id: "ao-dai-nhien", name: "Áo dài Nhiên và An", blurb: "Áo dài tơ nhăn form suông nhẹ: Nhiên xanh rêu, An hồng tôm. Số lượng rất ít." },
   { id: "ao-len-ke-ngang", name: "Áo cộc len kẻ ngang", blurb: "Áo len dệt kim phong cách Paris Chic: kẻ ngang và polo cổ nâu." },
   { id: "canji-shirt", name: "Canji Shirt", blurb: "Áo khoác cardigan dệt kim mỏng, cài nút ngọc trai." }
 ];
@@ -281,18 +281,53 @@ window.PRODUCTS = [
     sizes: ["M", "L"],
     modes: [
       { id: "ao", label: "Chỉ áo", groups: ["ao"], price: { early: 690000, late: 790000 } },
-      { id: "bo", label: "Cả bộ (áo + quần)", groups: [], priceByColor: { "hong-tom": { early: 899000, late: 1099000 }, "xanh-reu": { early: 990000, late: 1190000 } } }
+      { id: "bo", label: "Cả bộ (áo + quần)", groups: [], priceByColor: { "xanh-reu": { early: 990000, late: 1190000 } } }
     ],
     colors: [
-      { id: "xanh-reu", name: "Xanh rêu", hex: "#9aa43e", code: "AD-NHIEN-XR", pairCode: "QUAN-AD-CHUN", pairName: "quần lụa nâu cạp chun có túi", images: ["images/ao-dai/nhien-xanh-reu-1.jpg", "images/ao-dai/nhien-xanh-reu-2.jpg", "images/ao-dai/nhien-xanh-reu-3.jpg", "images/ao-dai/nhien-xanh-reu-chi-tiet.jpg"] },
-      { id: "hong-tom", name: "Hồng tôm", hex: "#ee9f8a", code: "AD-NHIEN-HT", pairCode: "QUAN-AD-KHOA", pairName: "quần cạp khóa màu hồng", images: ["images/ao-dai/nhien-hong-tom-1.jpg", "images/ao-dai/nhien-hong-tom-2.jpg"] }
+      { id: "xanh-reu", name: "Xanh rêu", hex: "#9aa43e", code: "AD-NHIEN-XR", pairCode: "QUAN-AD-CHUN", pairName: "quần lụa nâu cạp chun có túi", images: ["images/ao-dai/nhien-v2-1.jpg", "images/ao-dai/nhien-v2-2.jpg", "images/ao-dai/nhien-v2-3.jpg", "images/ao-dai/nhien-v2-4.jpg", "images/ao-dai/nhien-v2-5.jpg", "images/ao-dai/nhien-v2-6.jpg", "images/ao-dai/nhien-v2-7.jpg", "images/ao-dai/nhien-v2-8.jpg", "images/ao-dai/nhien-v2-9.jpg"] }
     ],
+    seo: { title: "Áo dài Nhiên xanh rêu: áo dài tơ nhăn form suông, tay phồng, cài cúc vai", description: "Áo dài Nhiên màu xanh rêu: áo dài tơ nhăn form suông không chiết eo, cổ tròn thấp, tay dài hơi phồng, xẻ tà cao. Mua riêng áo hoặc cả bộ với quần lụa nâu cạp chun có túi." },
     summary: "Áo dài tơ nhăn form suông nhẹ, không chiết eo, cổ tròn thấp và tay dài hơi phồng.",
     highlights: [
       "Tơ nhăn không giãn, form suông nhẹ, không chiết eo.",
-      "Cổ tròn thấp, hàng cúc vàng nhỏ trên vai.",
-      "Tay dài hơi phồng, cổ tay cài cúc.",
-      "Bộ xanh rêu đi cùng quần lụa nâu cạp chun có túi; bộ hồng tôm đi cùng quần cạp khóa màu hồng.",
+      "Cổ tròn thấp, hàng cúc nhỏ cùng tông cài chéo trên vai.",
+      "Tay dài hơi phồng, cổ tay xếp ly cài cúc; xẻ tà cao hai bên.",
+      "Mua riêng áo, hoặc cả bộ với quần lụa nâu cạp chun có túi.",
+      "May số lượng rất ít."
+    ],
+    sizeGuide: {
+      type: "weight",
+      note: "Form suông, chọn size theo chiều cao và cân nặng. Vải tơ nhăn không giãn. Hiện chỉ còn size M và L.",
+      measureHead: ["Size", "Ngực", "Eo", "Mông"],
+      measures: [["S", 84, 68, 88], ["M", 88, 72, 92], ["L", 92, 76, 96]],
+      fitHead: ["Size", "Chiều cao", "Cân nặng"],
+      fit: [["S", "1m50 – 1m58", "42 – 47kg"], ["M", "1m53 – 1m62", "47 – 52kg"], ["L", "1m55 – 1m65", "52 – 57kg"]],
+      weightBreaks: [["S", 0, 47], ["M", 47, 52], ["L", 52, 99]],
+      weightRange: [42, 57],
+      lengths: [["1m50", "chạm mắt cá chân"], ["1m55 – 1m58", "gần chạm mắt cá"], ["1m60 – 1m65", "trên mắt cá 5 – 8cm"]]
+    }
+  },
+  {
+    id: "ao-dai-an",
+    name: "Áo dài An",
+    collection: "ao-dai-nhien",
+    isNew: true,
+    preorder: true,
+    sizes: ["M", "L"],
+    modes: [
+      { id: "ao", label: "Chỉ áo", groups: ["ao"], price: { early: 690000, late: 790000 } },
+      { id: "bo", label: "Cả bộ (áo + quần)", groups: [], priceByColor: { "hong-tom": { early: 899000, late: 1099000 } } }
+    ],
+    colors: [
+      { id: "hong-tom", name: "Hồng tôm", hex: "#ee9f8a", code: "AD-NHIEN-HT", pairCode: "QUAN-AD-KHOA", pairName: "quần cạp khóa màu hồng", images: ["images/ao-dai/an-v2-1.jpg", "images/ao-dai/an-v2-2.jpg", "images/ao-dai/an-v2-3.jpg", "images/ao-dai/an-v2-4.jpg", "images/ao-dai/an-v2-5.jpg", "images/ao-dai/an-v2-6.jpg", "images/ao-dai/an-v2-7.jpg", "images/ao-dai/an-v2-8.jpg", "images/ao-dai/an-v2-9.jpg"] }
+    ],
+    seo: { title: "Áo dài An hồng tôm: áo dài tơ nhăn form suông, tay phồng, cài cúc vai", description: "Áo dài An màu hồng tôm: áo dài tơ nhăn form suông không chiết eo, cổ tròn thấp, tay dài hơi phồng, xẻ tà cao. Mua riêng áo hoặc cả bộ với quần cạp khóa màu hồng." },
+    summary: "Áo dài tơ nhăn form suông nhẹ, không chiết eo, cổ tròn thấp và tay dài hơi phồng.",
+    highlights: [
+      "Tơ nhăn không giãn, form suông nhẹ, không chiết eo.",
+      "Cổ tròn thấp, hàng cúc nhỏ cùng tông cài chéo trên vai.",
+      "Tay dài hơi phồng, cổ tay xếp ly cài cúc; xẻ tà cao hai bên.",
+      "Mua riêng áo, hoặc cả bộ với quần cạp khóa màu hồng.",
       "May số lượng rất ít."
     ],
     sizeGuide: {
