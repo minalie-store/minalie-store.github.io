@@ -48,7 +48,8 @@ window.STOCK = {
   "AO-CANJI-TR": { Freesize: 5 },
   "AO-CANJI-DE": { Freesize: 5 },
   "AO-COZY-DE": { Freesize: 5 },
-  "AD-THANHLIEN-HD": { M: 5, L: 5, XL: 5 }
+  "AD-THANHLIEN-HD": { M: 5, L: 5, XL: 5 },
+  "AD-THANHNHA-TK": { S: 5, M: 5, L: 5, XL: 5 }
 };
 
 window.COLLECTIONS = [
@@ -57,6 +58,7 @@ window.COLLECTIONS = [
   { id: "ao-dai-nhien", name: "Áo dài Nhiên và An", blurb: "Áo dài tơ nhăn form suông nhẹ: Nhiên xanh rêu, An hồng tôm. Số lượng rất ít." },
   { id: "ao-len-ke-ngang", name: "Áo cộc len kẻ ngang", blurb: "Áo len dệt kim phong cách Paris Chic: kẻ ngang và polo cổ nâu." },
   { id: "ao-dai-thanh-lien", name: "Áo dài Thanh Liên", blurb: "Áo dài lụa tằm hồng đào dệt hoa sen." },
+  { id: "ao-dai-thanh-nha", name: "Áo dài Thanh Nhã", blurb: "Áo dài lụa hai da trắng kem dệt hoa, cúc ngọc trai. Đặt trước." },
   { id: "canji-shirt", name: "Canji Shirt", blurb: "Áo khoác cardigan dệt kim mỏng, cài nút ngọc trai." }
 ];
 
@@ -74,6 +76,31 @@ window.GROUPS = {
   - pairCode: mã SP của quần đi kèm khi mua bộ (theo màu).
 */
 window.PRODUCTS = [
+  {
+    id: "ao-dai-thanh-nha",
+    name: "Áo dài Thanh Nhã",
+    collection: "ao-dai-thanh-nha",
+    isNew: true,
+    sizes: ["S", "M", "L", "XL"],
+    modes: [{ id: "main", label: "Áo", groups: ["ao"], price: 1200000 }],
+    colors: [
+      { id: "trang-kem", name: "Trắng kem", hex: "#f1e9da", code: "AD-THANHNHA-TK", images: ["images/thanh-nha/thanh-nha-trang-kem-muse-1.jpg", "images/thanh-nha/thanh-nha-trang-kem-muse-2.jpg", "images/thanh-nha/thanh-nha-trang-kem-muse-3.jpg", "images/thanh-nha/thanh-nha-trang-kem-muse-4.jpg"] }
+    ],
+    seo: { title: "Áo dài Thanh Nhã trắng kem: lụa hai da dệt hoa, cúc ngọc trai", description: "Áo dài Thanh Nhã màu trắng kem, lụa hai da dệt hoa, cúc ngọc trai, tay raglan. Size S đến XL. Hàng đặt trước, gửi sau 15 ngày.", alts: ["Áo dài Thanh Nhã trắng kem nhìn chính diện, toàn thân trong thư viện", "Áo dài Thanh Nhã góc nghiêng, người mẫu bước bên kệ sách", "Cận cổ tròn và cúc ngọc trai cài chéo của áo dài Thanh Nhã", "Mặt lưng áo dài Thanh Nhã trắng kem"] },
+    summary: "Áo dài lụa hai da trắng kem dệt hoa nổi, cài cúc ngọc trai. Hàng đặt trước, gửi sau 15 ngày.",
+    highlights: [
+      "Hàng đặt trước: may theo đơn, gửi sau 15 ngày.",
+      "Lụa hai da dệt hoa nổi tông trên tông.",
+      "Cổ tròn thấp, tay raglan, 4 cúc ngọc trai cài chéo vai.",
+      "Cổ tay bo xếp ly với 3 cúc ngọc trai, khoá kéo giữa lưng.",
+      "Giá gồm áo dài, không gồm quần."
+    ],
+    sizeGuide: { type: "table", note: "Hàng đặt trước, gửi sau 15 ngày. Số đo có thể chênh 1 – 2cm tùy cách đo. Nếu phân vân, vui lòng nhắn Zalo để được tư vấn.",
+      tables: [
+        { title: "Số đo (cm)", head: ["Size", "Ngực", "Eo", "Mông", "Dài tay"], rows: [["S", 84, 68, 88, 58], ["M", 88, 72, 92, 60], ["L", 92, 76, 96, 62], ["XL", 96, 80, 100, 63]] },
+        { title: "Gợi ý chọn size", head: ["Size", "Chiều cao (cm)", "Cân nặng (kg)"], rows: [["S", "150 – 158", "42 – 47"], ["M", "153 – 162", "47 – 52"], ["L", "155 – 165", "52 – 57"], ["XL", "158 – 168", "57 – 62"]] }
+      ] }
+  },
   {
     id: "cozy-shirt",
     name: "Cozy Shirt – Áo len dệt kim cổ polo xẻ V kẻ ngang",
