@@ -379,7 +379,7 @@ window.PRODUCTS = [
     sizes: ["M", "L", "XL"],
     modes: [{ id: "main", label: "Cả bộ (áo + quần)", groups: ["ao"], price: 1200000, salePrice: 899000 }],
     colors: [
-      { id: "hong-dao", name: "Hồng đào", hex: "#f2c6b4", code: "AD-THANHLIEN-HD", images: ["images/thanh-lien/thanh-lien-hong-dao-muse-1.jpg", "images/thanh-lien/thanh-lien-hong-dao-muse-2.jpg", "images/thanh-lien/thanh-lien-hong-dao-muse-3.jpg"] }
+      { id: "hong-dao", name: "Hồng đào", hex: "#f2c6b4", code: "AD-THANHLIEN-HD", images: ["images/thanh-lien/thanh-lien-co-moi-1.jpg", "images/thanh-lien/thanh-lien-co-moi-2.jpg", "images/thanh-lien/thanh-lien-co-moi-3.jpg", "images/thanh-lien/thanh-lien-co-moi-4.jpg", "images/thanh-lien/thanh-lien-co-moi-5.jpg"] }
     ],
     seo: { title: "Áo dài Thanh Liên hồng đào: áo dài lụa tằm dệt hoa sen, cổ trụ tay dài", description: "Áo dài Thanh Liên màu hồng đào: lụa tằm dệt họa tiết hoa sen, cổ trụ, tay dài, cúc sen, tà áo thướt tha. Size M, L, XL." },
     summary: "Áo dài lụa tằm màu hồng đào dệt họa tiết hoa sen, cổ trụ, tay dài.",
