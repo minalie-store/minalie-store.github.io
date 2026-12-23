@@ -82,7 +82,7 @@ window.PRODUCTS = [
     collection: "ao-dai-thanh-nha",
     isNew: true,
     sizes: ["S", "M", "L", "XL"],
-    modes: [{ id: "main", label: "Áo", groups: ["ao"], price: 1200000, salePrice: 899000 }],
+    modes: [{ id: "main", label: "Cả bộ (áo + quần)", groups: ["ao"], price: 1200000, salePrice: 899000 }],
     colors: [
       { id: "trang-kem", name: "Trắng kem", hex: "#f1e9da", code: "AD-THANHNHA-TK", images: ["images/thanh-nha/thanh-nha-trang-kem-muse-1.jpg", "images/thanh-nha/thanh-nha-trang-kem-muse-2.jpg", "images/thanh-nha/thanh-nha-trang-kem-muse-3.jpg", "images/thanh-nha/thanh-nha-trang-kem-muse-4.jpg"] }
     ],
@@ -93,7 +93,7 @@ window.PRODUCTS = [
       "Lụa hai da dệt hoa nổi tông trên tông.",
       "Cổ tròn thấp, tay raglan, 4 cúc ngọc trai cài chéo vai.",
       "Cổ tay bo xếp ly với 3 cúc ngọc trai, khoá kéo giữa lưng.",
-      "Giá gồm áo dài, không gồm quần."
+      "Giá cả bộ: gồm áo dài và quần cùng chất vải."
     ],
     sizeGuide: { type: "table", note: "Hàng đặt trước, gửi sau 15 ngày. Số đo có thể chênh 1 – 2cm tùy cách đo. Nếu phân vân, vui lòng nhắn Zalo để được tư vấn.",
       tables: [
@@ -377,13 +377,14 @@ window.PRODUCTS = [
     collection: "ao-dai-thanh-lien",
     isNew: true,
     sizes: ["M", "L", "XL"],
-    modes: [{ id: "main", label: "Áo", groups: ["ao"], price: 1200000, salePrice: 899000 }],
+    modes: [{ id: "main", label: "Cả bộ (áo + quần)", groups: ["ao"], price: 1200000, salePrice: 899000 }],
     colors: [
       { id: "hong-dao", name: "Hồng đào", hex: "#f2c6b4", code: "AD-THANHLIEN-HD", images: ["images/thanh-lien/thanh-lien-hong-dao-muse-1.jpg", "images/thanh-lien/thanh-lien-hong-dao-muse-2.jpg", "images/thanh-lien/thanh-lien-hong-dao-muse-3.jpg"] }
     ],
     seo: { title: "Áo dài Thanh Liên hồng đào: áo dài lụa tằm dệt hoa sen, cổ trụ tay dài", description: "Áo dài Thanh Liên màu hồng đào: lụa tằm dệt họa tiết hoa sen, cổ trụ, tay dài, cúc sen, tà áo thướt tha. Size M, L, XL." },
     summary: "Áo dài lụa tằm màu hồng đào dệt họa tiết hoa sen, cổ trụ, tay dài.",
     highlights: [
+      "Giá cả bộ: gồm áo dài và quần cùng chất vải.",
       "Lụa tằm dệt họa tiết hoa sen, dày dặn.",
       "Màu hồng đào nhã nhặn, hợp ngày Tết và dịp trang trọng.",
       "Cổ trụ, tay dài, cài cúc sen.",
