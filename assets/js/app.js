@@ -45,6 +45,7 @@
     var v = mode.priceByColor ? mode.priceByColor[colorId] : mode.price;
     var early = typeof v === "object" && earlyActive();
     var base = typeof v === "number" ? v : (early ? v.early : v.late);
+    if (mode.salePrice && mode.salePrice < base) return { now: mode.salePrice, was: base, sale: Math.round((1 - mode.salePrice / base) * 100), own: true };
     if (saleOn()) return { now: Math.round(base * (1 - C.sale.percent / 100) / 1000) * 1000, was: base, sale: C.sale.percent };
     if (typeof v === "number") return { now: v };
     return early ? { now: v.early, was: v.late, early: true } : { now: v.late };
@@ -373,7 +374,7 @@
     var sizes = '<div class="field-label"><span>Kích cỡ</span><b>' + (S.size || "Chưa chọn") + '</b></div><div class="chips" role="group" aria-label="Kích cỡ">' + p.sizes.map(function (s) { var n = avail(p, mode, color, s); return '<button class="chip' + (S.size === s ? " on" : "") + (n <= 0 ? " out" : "") + '" data-size="' + s + '"' + (n <= 0 ? ' disabled title="Hết hàng" aria-label="Size ' + s + ', hết hàng"' : "") + ">" + s + "</button>"; }).join("") + "</div>" +
       (p.sizes.some(function (s) { return avail(p, mode, color, s) <= 0; }) ? '<p style="font-size:12.5px;color:var(--muted);margin:8px 0 0">Size mờ là đã hết hàng.</p>' : "");
     var pairNote = mode.id === "bo" ? '<div class="note-box">Bộ gồm ' + esc(p.name.charAt(0).toLowerCase() + p.name.slice(1)) + ' ' + esc(color.name.toLowerCase()) + " và " + esc(color.pairName) + ".</div>" : "";
-    var earlyNote = pr.early ? '<span class="early">Giá mua sớm đến hết 10/11</span>' : (pr.sale ? '<span class="early sale-note">' + esc(C.sale.name) + ": giảm " + pr.sale + "%" + (C.sale.endLabel ? " đến hết " + C.sale.endLabel : "") + "</span>" : "");
+    var earlyNote = pr.early ? '<span class="early">Giá mua sớm đến hết 10/11</span>' : (pr.own ? '<span class="early sale-note">Giá ưu đãi: giảm ' + pr.sale + '%</span>' : pr.sale ? '<span class="early sale-note">' + esc(C.sale.name) + ": giảm " + pr.sale + "%" + (C.sale.endLabel ? " đến hết " + C.sale.endLabel : "") + "</span>" : "");
     var preNote = pre ? '<div class="note-box"><b>Đặt trước.</b> Mở bán chính thức lúc 20:00 ngày 05/11/2026. Đơn đặt trước được giữ hàng theo thứ tự đặt, Minalie xác nhận qua số điện thoại.</div>' : "";
     var related = P.filter(function (x) { return x.id !== p.id; }).slice(0, 4).map(function (x) { return { p: x, m: x.modes[0] }; });
     var code = color.code + (mode.id === "bo" ? " + " + color.pairCode : "");
