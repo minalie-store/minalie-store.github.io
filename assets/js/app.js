@@ -109,6 +109,8 @@
   }
 
   /* ---------- danh sách thẻ sản phẩm ---------- */
+  // Sản phẩm listOnce chỉ hiện một thẻ; áo/quần chọn trong trang sản phẩm
+  function cardModes(p) { return p.listOnce ? p.modes.slice(0, 1) : p.modes; }
   function listEntries(kind) {
     var out = [];
     if (kind === "moi-nhat") {
@@ -116,7 +118,7 @@
     } else if (kind === "yeu-thich") {
       P.forEach(function (p) { if (wish.indexOf(p.id) >= 0) out.push({ p: p, m: p.modes[0] }); });
     } else if (GROUPS[kind]) {
-      P.forEach(function (p) { p.modes.forEach(function (m) { if ((m.groups || []).indexOf(kind) >= 0) out.push({ p: p, m: m }); }); });
+      P.forEach(function (p) { cardModes(p).forEach(function (m) { if ((m.groups || []).indexOf(kind) >= 0) out.push({ p: p, m: m }); }); });
     } else if (kind && kind.indexOf("c:") === 0) {
       P.forEach(function (p) { if (p.collection === kind.slice(2)) out.push({ p: p, m: p.modes[0] }); });
     } else {
@@ -217,7 +219,7 @@
   function pageHome() {
     setTitle("", "Minalie: Elegance in Ease, thanh lịch trong sự thoải mái. Thời trang nữ thiết kế. Elise Dress, Marine Set, áo dài Nhiên.");
     var feat = byId("elise-dress"), mar = byId("marine-set");
-    var all = []; P.forEach(function (p) { p.modes.forEach(function (m) { all.push({ p: p, m: m }); }); });
+    var all = []; P.forEach(function (p) { cardModes(p).forEach(function (m) { all.push({ p: p, m: m }); }); });
     var cats = [["Áo", "danh-muc.html?nhom=ao"], ["Váy", "danh-muc.html?nhom=vay"], ["Quần", "danh-muc.html?nhom=quan"], ["Set", "danh-muc.html?nhom=set"], ["Bộ sưu tập", "bo-suu-tap.html"], ["Mới nhất", "moi-nhat.html"]];
     var tiles = COLS.map(function (c, i) {
       var p = P.filter(function (x) { return x.collection === c.id; })[0]; var img = p ? firstImage(p) : "";

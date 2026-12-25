@@ -241,6 +241,7 @@ window.PRODUCTS = [
   },
   {
     id: "marine-set",
+    listOnce: true,
     name: "Marine Set - xanh navy",
     collection: "marine-set",
     isNew: false,
@@ -272,6 +273,7 @@ window.PRODUCTS = [
   },
   {
     id: "marine-set-ngu-coc",
+    listOnce: true,
     name: "Marine Set - ngũ cốc",
     collection: "marine-set",
     isNew: false,
