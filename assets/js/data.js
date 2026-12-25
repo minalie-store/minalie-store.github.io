@@ -312,8 +312,8 @@ window.PRODUCTS = [
     preorder: true,
     sizes: ["M", "L"],
     modes: [
-      { id: "bo", label: "Cả bộ (áo + quần)", groups: ["ao"], priceByColor: { "xanh-reu": { early: 990000, late: 1190000 } } },
-      { id: "ao", label: "Chỉ áo", groups: ["ao"], price: { early: 690000, late: 790000 } }
+      { id: "bo", label: "Cả bộ (áo + quần)", groups: ["ao"], price: 2390000, salePrice: 1190000 },
+      { id: "ao", label: "Chỉ áo", groups: ["ao"], price: 1590000, salePrice: 790000 }
     ],
     colors: [
       { id: "xanh-reu", name: "Xanh rêu", hex: "#9aa43e", code: "AD-NHIEN-XR", pairCode: "QUAN-AD-CHUN", pairName: "quần lụa nâu cạp chun có túi", images: ["images/ao-dai/nhien-v2-1.jpg", "images/ao-dai/nhien-v2-2.jpg", "images/ao-dai/nhien-v2-3.jpg", "images/ao-dai/nhien-v2-4.jpg", "images/ao-dai/nhien-v2-5.jpg", "images/ao-dai/nhien-v2-6.jpg", "images/ao-dai/nhien-v2-7.jpg", "images/ao-dai/nhien-v2-8.jpg", "images/ao-dai/nhien-v2-9.jpg"] }
@@ -348,8 +348,8 @@ window.PRODUCTS = [
     preorder: true,
     sizes: ["M", "L"],
     modes: [
-      { id: "bo", label: "Cả bộ (áo + quần)", groups: ["ao"], priceByColor: { "hong-tom": { early: 899000, late: 1099000 } } },
-      { id: "ao", label: "Chỉ áo", groups: ["ao"], price: { early: 690000, late: 790000 } }
+      { id: "bo", label: "Cả bộ (áo + quần)", groups: ["ao"], price: 2190000, salePrice: 1099000 },
+      { id: "ao", label: "Chỉ áo", groups: ["ao"], price: 1590000, salePrice: 790000 }
     ],
     colors: [
       { id: "hong-tom", name: "Hồng tôm", hex: "#ee9f8a", code: "AD-NHIEN-HT", pairCode: "QUAN-AD-KHOA", pairName: "quần cạp khóa màu hồng", images: ["images/ao-dai/an-v2-1.jpg", "images/ao-dai/an-v2-2.jpg", "images/ao-dai/an-v2-3.jpg", "images/ao-dai/an-v2-4.jpg", "images/ao-dai/an-v2-5.jpg", "images/ao-dai/an-v2-6.jpg", "images/ao-dai/an-v2-7.jpg", "images/ao-dai/an-v2-8.jpg", "images/ao-dai/an-v2-9.jpg"] }
