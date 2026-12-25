@@ -65,6 +65,8 @@
     if (!mode || !color) return null;
     return { p: p, mode: mode, color: color, price: priceFor(mode, color.id), max: avail(p, mode, color, l.size) };
   }
+  // Bỏ khỏi giỏ các sản phẩm đã gỡ khỏi web
+  cart = cart.filter(function (l) { return lineInfo(l); });
   function rowsFor(l) {
     var i = lineInfo(l), rows = [];
     var name = function (p, c) { return p.name + " - " + c.name; };

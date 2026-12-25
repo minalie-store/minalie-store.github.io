@@ -391,31 +391,5 @@ window.PRODUCTS = [
       "May số lượng ít."
     ],
     sizeGuide: { type: "note", note: "Bảng số đo chi tiết sẽ được cập nhật. Vui lòng nhắn Zalo để được tư vấn size." }
-  },
-  {
-    id: "quan-ao-dai-cap-khoa",
-    name: "Quần áo dài cạp khóa",
-    collection: "ao-dai-nhien",
-    isNew: true,
-    preorder: true,
-    sizes: ["M", "L"],
-    modes: [{ id: "main", label: "Quần", groups: ["quan"], price: { early: 290000, late: 390000 } }],
-    colors: [{ id: "hong", name: "Hồng", hex: "#f3d6d9", code: "QUAN-AD-KHOA", images: ["images/ao-dai/quan-cap-khoa-hong-1.jpg"] }],
-    summary: "Quần cạp khóa màu hồng, đi cùng áo dài Nhiên hồng tôm.",
-    highlights: ["Quần cạp khóa màu hồng.", "Đi cùng áo dài Nhiên màu hồng tôm.", "May số lượng rất ít."],
-    sizeGuide: { type: "note", note: "Chưa có bảng số đo chi tiết của quần. Vui lòng nhắn Zalo để được tư vấn size." }
-  },
-  {
-    id: "quan-ao-dai-cap-chun",
-    name: "Quần áo dài cạp chun có túi",
-    collection: "ao-dai-nhien",
-    isNew: true,
-    preorder: true,
-    sizes: ["M", "L"],
-    modes: [{ id: "main", label: "Quần", groups: ["quan"], price: { early: 390000, late: 490000 } }],
-    colors: [{ id: "nau-lua", name: "Nâu (lụa)", hex: "#5b3626", code: "QUAN-AD-CHUN", images: ["images/ao-dai/quan-cap-chun-nau-1.jpg"] }],
-    summary: "Quần lụa nâu cạp chun có túi, đi cùng áo dài Nhiên xanh rêu.",
-    highlights: ["Lụa màu nâu, cạp chun, có túi.", "Đi cùng áo dài Nhiên màu xanh rêu.", "May số lượng rất ít."],
-    sizeGuide: { type: "note", note: "Chưa có bảng số đo chi tiết của quần. Vui lòng nhắn Zalo để được tư vấn size." }
   }
 ];
