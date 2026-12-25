@@ -218,7 +218,7 @@
   /* ---------- trang chủ ---------- */
   function pageHome() {
     setTitle("", "Minalie: Elegance in Ease, thanh lịch trong sự thoải mái. Thời trang nữ thiết kế. Elise Dress, Marine Set, áo dài Nhiên.");
-    var feat = byId("elise-dress"), mar = byId("marine-set");
+    var feat = byId("ao-dai-thanh-nha"), mar = byId("ao-dai-thanh-lien");
     var all = []; P.forEach(function (p) { cardModes(p).forEach(function (m) { all.push({ p: p, m: m }); }); });
     var cats = [["Áo", "danh-muc.html?nhom=ao"], ["Váy", "danh-muc.html?nhom=vay"], ["Quần", "danh-muc.html?nhom=quan"], ["Set", "danh-muc.html?nhom=set"], ["Bộ sưu tập", "bo-suu-tap.html"], ["Mới nhất", "moi-nhat.html"]];
     var tiles = COLS.map(function (c, i) {
@@ -230,9 +230,8 @@
     gram = gram.slice(0, 6);
     var ig = gram.map(function (im) { return '<a href="' + C.instagram + '" target="_blank" rel="noopener" aria-label="Xem trên Instagram"><img loading="lazy" src="' + im + '" alt=""></a>'; }).join("");
     var slides = (saleOn() ? [{ bf: true }] : []).concat([
-      { img: "images/banner/new-collection-1.jpg", href: "moi-nhat.html", alt: "Bộ sưu tập mới Minalie: áo dài Nhiên, Elise Dress, Marine Set" },
-      { img: "images/banner/new-collection-marine.jpg", href: "san-pham.html?id=marine-set", alt: "Marine Set, bộ sưu tập mới Minalie" },
-      { img: "images/banner/new-collection-elise.jpg", href: "san-pham.html?id=elise-dress", alt: "Elise Dress, bộ sưu tập mới Minalie" }
+      { img: "images/banner/new-collection-ao-dai.jpg", href: "san-pham.html?id=ao-dai-thanh-lien", alt: "Áo dài Thanh Liên và Thanh Nhã, bộ sưu tập mới Minalie" },
+      { img: "images/banner/new-collection-1.jpg", href: "moi-nhat.html", alt: "Bộ sưu tập mới Minalie: áo dài Nhiên, Elise Dress, Marine Set" }
     ]);
     var banner = '<section class="bn" aria-roledescription="carousel" aria-label="Bộ sưu tập mới"><div class="bn-track" id="bn-track">' + slides.map(function (sl, i) {
       if (sl.bf) return '<a class="bn-slide bf" role="group" aria-roledescription="slide" aria-label="' + (i + 1) + " / " + slides.length + '" href="danh-muc.html"><div class="bf-in"><div class="bf-txt"><p class="bf-k">' + esc(C.sale.name) + '</p><h2>Giảm <em>' + C.sale.percent + '%</em><span> toàn bộ cửa hàng</span></h2><p class="bf-s">' + (C.sale.endLabel ? "Đến hết " + C.sale.endLabel + " · " : "") + 'Giá đã giảm trên từng sản phẩm</p><span class="btn light">Mua ngay</span></div><div class="bf-pics" aria-hidden="true">' + ["elise-dress", "marine-set", "ao-coc-len-ke-ngang", "ao-dai-nhien"].map(function (id) { var pp = byId(id); var im = pp ? firstImage(pp) : ""; return im ? '<img src="' + im + '" alt="" width="400" height="533">' : ""; }).join("") + '<span class="bf-off">-' + C.sale.percent + '%</span></div></div></a>';
@@ -240,8 +239,8 @@
     }).join("") + '</div><button class="bn-arr prev" type="button" aria-label="Banner trước">‹</button><button class="bn-arr next" type="button" aria-label="Banner sau">›</button><button class="bn-pause" type="button" aria-label="Tạm dừng banner" aria-pressed="false"><span aria-hidden="true"></span></button><div class="bn-dots" id="bn-dots">' + slides.map(function (e, i) { return '<button type="button" aria-label="Chuyển đến banner ' + (i + 1) + '"></button>'; }).join("") + "</div></section>";
     app().innerHTML = '<div class="rt">' + banner +
       '<section class="rt-hero" aria-label="Nổi bật">' +
-      '<a class="rt-tile" href="san-pham.html?id=' + feat.id + '"><img src="' + firstImage(feat) + '" alt="Elise Dress màu trắng kem"><div class="rt-over"><p class="rt-k">Bộ sưu tập mới · 2026</p><h1>Elegance in Ease.</h1><p class="rt-s">Thanh lịch trong sự thoải mái.</p><span class="btn light">Mua Elise Dress</span></div></a>' +
-      '<a class="rt-tile" href="san-pham.html?id=' + mar.id + '"><img src="' + firstImage(mar) + '" alt="Marine Set màu xanh than"><div class="rt-over"><p class="rt-k">Bộ áo và quần đũi tre</p><h2>Marine Set</h2><p class="rt-s">Nhẹ, thoáng, chỉn chu cả ngày.</p><span class="btn light">Mua Marine Set</span></div></a></section>' +
+      '<a class="rt-tile" href="san-pham.html?id=' + feat.id + '"><img src="' + firstImage(feat) + '" alt="Áo dài Thanh Nhã màu trắng kem"><div class="rt-over"><p class="rt-k">Bộ sưu tập mới · 2026</p><h1>Elegance in Ease.</h1><p class="rt-s">Áo dài Thanh Nhã trắng kem, lụa hai da.</p><span class="btn light">Mua áo dài Thanh Nhã</span></div></a>' +
+      '<a class="rt-tile" href="san-pham.html?id=' + mar.id + '"><img src="' + firstImage(mar) + '" alt="Áo dài Thanh Liên màu hồng đào"><div class="rt-over"><p class="rt-k">Áo dài lụa hai da</p><h2>Thanh Liên</h2><p class="rt-s">Hồng đào dệt hoa sen, cả bộ áo và quần.</p><span class="btn light">Mua áo dài Thanh Liên</span></div></a></section>' +
       '<nav class="rt-cats" aria-label="Danh mục">' + cats.map(function (c) { return '<a href="' + c[1] + '">' + c[0] + "</a>"; }).join("") + "</nav>" +
       '<section class="rt-sec"><div class="wrap"><div class="rt-head"><h2>Mới ra mắt</h2><a class="more" href="moi-nhat.html">Xem tất cả</a></div><div class="rt-railwrap"><button class="rt-arr prev" type="button" aria-label="Xem sản phẩm trước">‹</button><div class="rt-rail" id="rt-rail">' + listEntries("moi-nhat").map(card).join("") + '</div><button class="rt-arr next" type="button" aria-label="Xem sản phẩm sau">›</button></div></div></section>' +
       '<section class="words"><div class="wrap"><span class="eyebrow">Minalie thiết kế gì?</span><div class="big"><span data-rv><b>Timeless designs.</b><small>Thiết kế vượt thời gian</small></span><span data-rv><b>Thoughtful details.</b><small>Chi tiết tinh tế</small></span><span data-rv><b>Everyday comfort.</b><small>Thoải mái mỗi ngày</small></span></div><div class="words-foot" data-rv><p>Chất liệu ít nhăn, thoáng mát, giữ dáng. Phom suông nhẹ, dễ phối với những món đã có trong tủ đồ.</p><a class="btn" href="gioi-thieu.html">Đọc triết lý thiết kế</a></div></div></section>' +
