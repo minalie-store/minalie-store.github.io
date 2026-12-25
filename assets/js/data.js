@@ -107,7 +107,7 @@ window.PRODUCTS = [
     collection: "ao-len-ke-ngang",
     isNew: true,
     sizes: ["Freesize"],
-    modes: [{ id: "main", label: "Áo", groups: ["ao"], price: 1630000, salePrice: 489000 }],
+    modes: [{ id: "main", label: "Áo", groups: ["ao"], price: 1650000, salePrice: 489000 }],
     colors: [
       { id: "den-ke-trang", name: "Đen kẻ trắng", hex: "#1c1c1c", code: "AO-COZY-DE", images: ["images/cozy/cozy-den-ke-trang-01.jpg","images/cozy/cozy-den-ke-trang-02.jpg","images/cozy/cozy-den-ke-trang-03.jpg","images/cozy/cozy-den-ke-trang-04.jpg","images/cozy/cozy-den-ke-trang-05.jpg","images/cozy/cozy-den-ke-trang-06.jpg","images/cozy/cozy-den-ke-trang-07.jpg","images/cozy/cozy-den-ke-trang-08.jpg","images/cozy/cozy-den-ke-trang-09.jpg","images/cozy/cozy-den-ke-trang-10.jpg","images/cozy/cozy-den-ke-trang-11.jpg"] }
     ],
@@ -134,7 +134,7 @@ window.PRODUCTS = [
     collection: "canji-shirt",
     isNew: true,
     sizes: ["Freesize"],
-    modes: [{ id: "main", label: "Áo", groups: ["ao"], price: 1163000, salePrice: 349000 }],
+    modes: [{ id: "main", label: "Áo", groups: ["ao"], price: 1190000, salePrice: 349000 }],
     colors: [
       { id: "trang", name: "Trắng", hex: "#f4f1ea", code: "AO-CANJI-TR", images: ["images/canji/canji-trang-muse3-1.jpg", "images/canji/canji-trang-muse3-2.jpg", "images/canji/canji-trang-muse3-3.jpg"] },
       { id: "den", name: "Đen", hex: "#1c1c1c", code: "AO-CANJI-DE", images: ["images/canji/canji-den-muse3-1.jpg", "images/canji/canji-den-muse3-2.jpg", "images/canji/canji-den-muse3-3.jpg"] }
@@ -161,7 +161,7 @@ window.PRODUCTS = [
     collection: "ao-len-ke-ngang",
     isNew: true,
     sizes: ["Freesize"],
-    modes: [{ id: "main", label: "Áo", groups: ["ao"], price: 1497000, salePrice: 449000 }],
+    modes: [{ id: "main", label: "Áo", groups: ["ao"], price: 1490000, salePrice: 449000 }],
     colors: [
       { id: "trang-co-nau", name: "Trắng cổ nâu", hex: "#f4efe6", code: "AO-LEN-POLO-TR", images: ["images/ao-polo/ao-len-polo-co-nau-muse1-1.jpg", "images/ao-polo/ao-len-polo-co-nau-muse1-2.jpg", "images/ao-polo/ao-len-polo-co-nau-muse1-3.jpg"] }
     ],
@@ -187,7 +187,7 @@ window.PRODUCTS = [
     collection: "ao-len-ke-ngang",
     isNew: true,
     sizes: ["S", "M", "L", "XL"],
-    modes: [{ id: "main", label: "Áo", groups: ["ao"], price: 1497000, salePrice: 449000 }],
+    modes: [{ id: "main", label: "Áo", groups: ["ao"], price: 1490000, salePrice: 449000 }],
     colors: [
       { id: "trang", name: "Trắng", hex: "#f4f1ea", code: "AO-LEN-KENGANG-TR", images: ["images/ao-len/ao-len-ke-ngang-trang-muse1-1.jpg", "images/ao-len/ao-len-ke-ngang-trang-muse1-2.jpg", "images/ao-len/ao-len-ke-ngang-trang-muse1-3.jpg"] },
       { id: "den", name: "Đen", hex: "#1c1c1c", code: "AO-LEN-KENGANG-DE", images: ["images/ao-len/ao-len-ke-ngang-den-muse1-1.jpg", "images/ao-len/ao-len-ke-ngang-den-muse1-2.jpg", "images/ao-len/ao-len-ke-ngang-den-muse1-3.jpg"] }
@@ -214,7 +214,7 @@ window.PRODUCTS = [
     collection: "elise-dress",
     isNew: true,
     sizes: ["S", "M", "L", "XL"],
-    modes: [{ id: "main", label: "Váy", groups: ["vay"], price: 2163000, salePrice: 649000 }],
+    modes: [{ id: "main", label: "Váy", groups: ["vay"], price: 2190000, salePrice: 649000 }],
     colors: [
       { id: "trang-kem", name: "Trắng kem", hex: "#efe6d8", code: "VAY-ELISE-TK", images: ["images/elise/elise-trang-kem-muse1-1.jpg", "images/elise/elise-trang-kem-muse1-2.jpg", "images/elise/elise-trang-kem-muse1-3.jpg"] },
       { id: "xanh-than", name: "Xanh than", hex: "#1f2a44", code: "VAY-ELISE-XT", images: ["images/elise/elise-xanh-than-muse1-1.jpg", "images/elise/elise-xanh-than-muse1-2.jpg", "images/elise/elise-xanh-than-muse1-3.jpg"] }
@@ -247,9 +247,9 @@ window.PRODUCTS = [
     isNew: false,
     sizes: ["S", "M", "L", "XL"],
     modes: [
-      { id: "set", label: "Cả bộ", groups: ["set"], price: 2163000, salePrice: 649000 },
-      { id: "ao", label: "Chỉ áo", groups: ["ao"], price: 1663000, salePrice: 499000, suffix: "áo" },
-      { id: "quan", label: "Chỉ quần", groups: ["quan"], price: 1497000, salePrice: 449000, suffix: "quần" }
+      { id: "set", label: "Cả bộ", groups: ["set"], price: 2190000, salePrice: 649000 },
+      { id: "ao", label: "Chỉ áo", groups: ["ao"], price: 1690000, salePrice: 499000, suffix: "áo" },
+      { id: "quan", label: "Chỉ quần", groups: ["quan"], price: 1490000, salePrice: 449000, suffix: "quần" }
     ],
     colors: [
       { id: "xanh-than", name: "Xanh navy", hex: "#1f2a44", code: "SET-MARINE-XT", images: ["images/marine/marine-xanh-than-v2-01.jpg", "images/marine/marine-xanh-than-v2-02.jpg", "images/marine/marine-xanh-than-v2-03.jpg", "images/marine/marine-xanh-than-v2-04.jpg", "images/marine/marine-xanh-than-v2-05.jpg", "images/marine/marine-xanh-than-v2-06.jpg", "images/marine/marine-xanh-than-v2-07.jpg", "images/marine/marine-xanh-than-v2-08.jpg", "images/marine/marine-xanh-than-v2-09.jpg", "images/marine/marine-xanh-than-v2-10.jpg", "images/marine/marine-xanh-than-v2-11.jpg", "images/marine/marine-xanh-than-v2-12.jpg", "images/marine/marine-xanh-than-v2-13.jpg"] }
@@ -279,9 +279,9 @@ window.PRODUCTS = [
     isNew: false,
     sizes: ["S", "M", "L", "XL"],
     modes: [
-      { id: "set", label: "Cả bộ", groups: ["set"], price: 2163000, salePrice: 649000 },
-      { id: "ao", label: "Chỉ áo", groups: ["ao"], price: 1663000, salePrice: 499000, suffix: "áo" },
-      { id: "quan", label: "Chỉ quần", groups: ["quan"], price: 1497000, salePrice: 449000, suffix: "quần" }
+      { id: "set", label: "Cả bộ", groups: ["set"], price: 2190000, salePrice: 649000 },
+      { id: "ao", label: "Chỉ áo", groups: ["ao"], price: 1690000, salePrice: 499000, suffix: "áo" },
+      { id: "quan", label: "Chỉ quần", groups: ["quan"], price: 1490000, salePrice: 449000, suffix: "quần" }
     ],
     colors: [
       { id: "ngu-coc", name: "Ngũ cốc", hex: "#d8c7a6", code: "SET-MARINE-NC", images: ["images/marine/marine-ngu-coc-v2-01.jpg", "images/marine/marine-ngu-coc-v2-02.jpg", "images/marine/marine-ngu-coc-v2-03.jpg", "images/marine/marine-ngu-coc-v2-04.jpg", "images/marine/marine-ngu-coc-v2-05.jpg", "images/marine/marine-ngu-coc-v2-06.jpg", "images/marine/marine-ngu-coc-v2-07.jpg", "images/marine/marine-ngu-coc-v2-08.jpg", "images/marine/marine-ngu-coc-v2-09.jpg", "images/marine/marine-ngu-coc-v2-10.jpg", "images/marine/marine-ngu-coc-v2-11.jpg", "images/marine/marine-ngu-coc-v2-12.jpg", "images/marine/marine-ngu-coc-v2-13.jpg"] }
