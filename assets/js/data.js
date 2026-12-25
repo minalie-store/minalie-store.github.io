@@ -134,7 +134,7 @@ window.PRODUCTS = [
     collection: "canji-shirt",
     isNew: true,
     sizes: ["Freesize"],
-    modes: [{ id: "main", label: "Áo", groups: ["ao"], price: 1190000, salePrice: 349000 }],
+    modes: [{ id: "main", label: "Áo", groups: ["ao"], price: 1490000, salePrice: 449000 }],
     colors: [
       { id: "trang", name: "Trắng", hex: "#f4f1ea", code: "AO-CANJI-TR", images: ["images/canji/canji-trang-muse3-1.jpg", "images/canji/canji-trang-muse3-2.jpg", "images/canji/canji-trang-muse3-3.jpg"] },
       { id: "den", name: "Đen", hex: "#1c1c1c", code: "AO-CANJI-DE", images: ["images/canji/canji-den-muse3-1.jpg", "images/canji/canji-den-muse3-2.jpg", "images/canji/canji-den-muse3-3.jpg"] }
