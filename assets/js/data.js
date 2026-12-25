@@ -82,7 +82,7 @@ window.PRODUCTS = [
     collection: "ao-dai-thanh-nha",
     isNew: true,
     sizes: ["S", "M", "L", "XL"],
-    modes: [{ id: "main", label: "Cả bộ (áo + quần)", groups: ["ao"], price: 1200000, salePrice: 899000 }],
+    modes: [{ id: "main", label: "Cả bộ (áo + quần)", groups: ["ao"], price: 2500000, salePrice: 1099000 }],
     colors: [
       { id: "trang-kem", name: "Trắng kem", hex: "#f1e9da", code: "AD-THANHNHA-TK", images: ["images/thanh-nha/thanh-nha-trang-kem-muse-1.jpg", "images/thanh-nha/thanh-nha-trang-kem-muse-2.jpg", "images/thanh-nha/thanh-nha-trang-kem-muse-3.jpg", "images/thanh-nha/thanh-nha-trang-kem-muse-4.jpg"] }
     ],
@@ -377,7 +377,7 @@ window.PRODUCTS = [
     collection: "ao-dai-thanh-lien",
     isNew: true,
     sizes: ["M", "L", "XL"],
-    modes: [{ id: "main", label: "Cả bộ (áo + quần)", groups: ["ao"], price: 1200000, salePrice: 899000 }],
+    modes: [{ id: "main", label: "Cả bộ (áo + quần)", groups: ["ao"], price: 2500000, salePrice: 1099000 }],
     colors: [
       { id: "hong-dao", name: "Hồng đào", hex: "#f2c6b4", code: "AD-THANHLIEN-HD", images: ["images/thanh-lien/thanh-lien-co-moi-1.jpg", "images/thanh-lien/thanh-lien-co-moi-2.jpg", "images/thanh-lien/thanh-lien-co-moi-3.jpg", "images/thanh-lien/thanh-lien-co-moi-4.jpg", "images/thanh-lien/thanh-lien-co-moi-5.jpg"] }
     ],
